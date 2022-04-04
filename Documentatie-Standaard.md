@@ -1,5 +1,3 @@
-Welcome to the Info wiki!
-
 ## Punten per modulen
 
 ### Inleiding
