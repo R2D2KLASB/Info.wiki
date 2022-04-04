@@ -1,6 +1,6 @@
-## Algemene Verbindingsinfo
+# Algemene Verbindingsinfo
 
-# How to connect to the raspberry pi
+## How to connect to the raspberry pi
 1. Connect the raspberry pi to ethernet and turn it on
 2. Connect your laptop to the same network as the raspberry pi
 3. Open a ssh client on your laptop
