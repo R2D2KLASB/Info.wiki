@@ -1,6 +1,6 @@
 # Inleiding
 
-Hier komt een inleiding voor de speech to text module
+Dit is de inleiding voor de module van speech to text. In onderstaande delen zal u kunnen lezen welke design keuzes we gemaakt hebben, wat we hebben geprobeerd en waar we momenteel staan. Dit zal enkele sprint weer worden aangepast tot het einde van het project. 
 
 # Documentatie
 We hebben meerdere branches op de Github. 1 hiervan is bedoeld voor het opnemen van de stem en deze dmv de microsoft API om te zetten naar een tekst. Momenteel staat dit nog in een json format. 
