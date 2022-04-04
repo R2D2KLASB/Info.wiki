@@ -3,7 +3,9 @@
 Hier komt een inleiding voor de speech to text module
 
 # Documentatie
+We hebben meerdere branches op de Github. 1 hiervan is bedoeld voor het opnemen van de stem en deze dmv de microsoft API om te zetten naar een tekst. Momenteel staat dit nog in een json format. 
 
+Tevens hebben we een branch voor het omzetten naar Gcode. Hier moet de input deze eerder genoemde json string zijn. Wij zijn momenteel we nog aan het wachten totdat we weten hoe groot de letters gaan zijn. 
 
 # Design keuzes
 
@@ -11,8 +13,11 @@ In eerste instantie hebben we geprobeerd de API van Google te gebruiken voor het
 
 Voor het opnemen van de stem ehbben wij gekozen voor Portaudio. Deze werkt namelijk op windows en linux. Tevens kan je hierbij meerdere geluids channels gebruiken. Echter zullen wij dit waarschijnlijk niet nodig hebben.
 
-# Stand van zaken
+Op het moment van schrijven is het plan om deze bovengenomende libraries en API werkend te krijgen op een Raspberry Py. Wij hebben hiervoor gekozen omdat wij liever niet een van onze laptops in de bibliotheek hebben staan. Tevens heeft het programma niet zoveel rekenkracht nodig om te functioneren.   
 
+# Stand van zaken
+Momenteel hebben we een stuk code om de spraak naar een json regel waar in de gesproken tekst staat. 
+Daarnaast hebben we een stuk code waarmee deze tekst omgezet kan worden tot Gcode. Hier zijn we enkel nog aan het wachten totdat we weten hoe groot de letters ongeveer zijn voordat we alle letters zelf kunnen invoeren. 
 
 # Voorgaand Werk
 
