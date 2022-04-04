@@ -13,3 +13,6 @@ credentials:
 - ddnsname: `deltarobot.loseyourip.com`
 - username: `deltarobot`
 - password: `deltarobot`
+
+## Keuzes 
+Na een aantal weken met de deltabot te getest te hebben is eruit gekomen dat deze op dit moment niet te besturen is. Om deze reden is de deltarobot op de plank gezet en is de focus op de XY plotter gelegd. De deltarobot is niet afgeschreven hier gaan we in de komende tijd nog wel mee aan de slag maar het geen primaire focus meer.
