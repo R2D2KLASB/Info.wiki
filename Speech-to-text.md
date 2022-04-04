@@ -13,7 +13,7 @@ In eerste instantie hebben we geprobeerd de API van Google te gebruiken voor het
 
 Voor het opnemen van de stem ehbben wij gekozen voor Portaudio. Deze werkt namelijk op windows en linux. Tevens kan je hierbij meerdere geluids channels gebruiken. Echter zullen wij dit waarschijnlijk niet nodig hebben.
 
-Op het moment van schrijven is het plan om deze bovengenomende libraries en API werkend te krijgen op een Raspberry Py. Wij hebben hiervoor gekozen omdat wij liever niet een van onze laptops in de bibliotheek hebben staan. Tevens heeft het programma niet zoveel rekenkracht nodig om te functioneren.   
+Op het moment van schrijven is het plan om deze bovengenomende libraries en API werkend te krijgen op een Raspberry Pi. Wij hebben hiervoor gekozen omdat wij liever niet een van onze laptops in de bibliotheek hebben staan. Tevens heeft het programma niet zoveel rekenkracht nodig om te functioneren.   
 
 # Stand van zaken
 Momenteel hebben we een stuk code om de spraak naar een json regel waar in de gesproken tekst staat. 
