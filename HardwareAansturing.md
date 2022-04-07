@@ -16,7 +16,11 @@ credentials:
 - password: `deltarobot`
 
 ## Design keuzes 
+# hardware
 Na een aantal weken met de deltabot te getest te hebben is eruit gekomen dat deze op dit moment niet te besturen is. Om deze reden is de deltarobot op de plank gezet en is de focus op de XY plotter gelegd. De deltarobot is niet afgeschreven hier gaan we in de komende tijd nog wel mee aan de slag maar het geen primaire focus meer.
+
+# communicatie RPI - Arduino
+Voor de communicatie is gekozen voor serialLib, deze is ook aanwezig in de github, met de library wordt de G-code vanaf een ros node naar de arduino gestuurd om vervolgens een printer aan te sturen.
 
 
 ## Voorgaand werk
