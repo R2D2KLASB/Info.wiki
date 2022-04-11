@@ -66,5 +66,6 @@ IP router: 				192.168.1.1
 ## Design keuzes
 Op dit moment focussen we ons op de eerste oplevering. Ons systeem is op dit moment gedecentraliseerd en dat betekent dat we geen traffic control kunnen uitvoeren. Dat is voor nu niet erg, maar dat moet later nog wel gemaakt worden. Verder hebben we gekozen om voor de eerste oplevering met .txt files te werken voor het doorgeven van de gcode. Hier hebben we voor gekozen omdat ros2 librarys gebruikt die buiten ros2 (dus bij code van andere groepjes) niet te includen zijn. Hierdoor werkt een get() functie dus niet.
 
-## stand van zaken
+## voorgaand werk voorkomen 
+In het begin van het project hebben wij geprobeert met ros2 te werken op een linux virtual machine. Dit werkte niet lekker mee en het was erg lastig om apparaten buiten de machine een node te versturen.
 
