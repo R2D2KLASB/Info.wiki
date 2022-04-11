@@ -2,12 +2,12 @@
 ## Inleiding
 In deze wiki wordt uitgelegd hoe de infrastructuur werkt binnen het r2d2 project/
 ## Documentatie
-# nodes
+## nodes
 Op dit moment worden er twee nodes gebruikt voor het verzenden en ontvangen van een string die de gebruikte gcode bevat.
 send_node leest de gcode uit gcode_send.txt bestand en verwijderd dit bestand nadat het gelezen is. deze gcode verstuur hij naar de receive_node.
 reveive_node krijgt de gcode binnen van de send_node en maakt gcode_receive.txt aan en zet dit daar in. Als er nieuwe gcode binnenkomt verwijderd hij de oude gcode en zet er de nieuwe gcode in.
 
-# stappenplan ros2 op windows:
+## stappenplan ros2 op windows:
 
 stap 1: volg de stappen op deze site
 https://ms-iot.github.io/ROSOnWindows/GettingStarted/SetupRos2.html
@@ -53,7 +53,7 @@ om een node te starten typ: 'ros2 run <package_name> <arg>'
 dus bijv: 'ros2 run send_node hallo'
 
 
-# Router verbindingen
+## Router verbindingen
 verbinding maken met de router:
 
 SSID: TekenRobot
