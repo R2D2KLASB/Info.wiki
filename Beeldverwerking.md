@@ -17,7 +17,7 @@ In de toekomst willen we graag nog een mooie kast bouwen waar de foto's in gemaa
 Maar ons grootste doel is er voor zorgen dat we een foto kunnen maken en dat het zo strak wordt omgezet dat we ook hele complexen tekeningen kunnen na tekenen samen met hardware.
 Werken met curves is ook nog een mooie doelstelling.
 
-##Voorgaande werk
+## Voorgaande werk
 In de eerste week hebben we jpg omgezet naar bitmap. Dit was succesvol en hier hebben we ook nog de code voor stel zou het ooit nog nodig moeten zijn.
 Vervolgens zijn we gaan kijken of we jpg kunnen omzetten naar Gcode dit lukte niet direct de libraries die we hadden geprobeerd werkten niet lekker daarom zijn we voor anderen oplossing gaan zoeken. 
 Ook was er 1 Gcode librarie die niet werkte na het stappen plan gevolgd te hebben op hun site. https://github.com/pjpscriv/py-svg2gcode
