@@ -60,8 +60,9 @@ SSID: TekenRobot
 WW: 	teambeter
 
 vaste IP hardware Raspberry:	192.168.1.136	(via putty aan te sturen)
-
 IP router: 				192.168.1.1
+IP vision pi:			192.168.1.140	(via putty aan te sturen)
+site om fotos te uploaden:	192.168.1.140:8080
 
 ## Design keuzes
 Op dit moment focussen we ons op de eerste oplevering. Ons systeem is op dit moment gedecentraliseerd en dat betekent dat we geen traffic control kunnen uitvoeren. Dat is voor nu niet erg, maar dat moet later nog wel gemaakt worden. Verder hebben we gekozen om voor de eerste oplevering met .txt files te werken voor het doorgeven van de gcode. Hier hebben we voor gekozen omdat ros2 librarys gebruikt die buiten ros2 (dus bij code van andere groepjes) niet te includen zijn. Hierdoor werkt een get() functie dus niet.
