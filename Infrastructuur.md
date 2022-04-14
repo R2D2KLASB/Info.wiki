@@ -60,8 +60,11 @@ SSID: TekenRobot
 WW: 	teambeter
 
 vaste IP hardware Raspberry:	192.168.1.136	(via putty aan te sturen)
+
 IP router: 				192.168.1.1
+
 IP vision pi:			192.168.1.140	(via putty aan te sturen)
+
 site om fotos te uploaden:	192.168.1.140:8080
 
 ## Design keuzes
