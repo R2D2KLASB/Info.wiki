@@ -22,3 +22,5 @@ In de eerste week hebben we jpg omgezet naar bitmap. Dit was succesvol en hier h
 Vervolgens zijn we gaan kijken of we jpg kunnen omzetten naar Gcode dit lukte niet direct de libraries die we hadden geprobeerd werkten niet lekker daarom zijn we voor anderen oplossing gaan zoeken. 
 Ook was er 1 Gcode librarie die niet werkte na het stappen plan gevolgd te hebben op hun site. https://github.com/pjpscriv/py-svg2gcode
 We hebben ook poging gedaan om Ros 2 werkend te krijgen via de raspberry pi dit werkte in eerste instantie niet omdat we nog rasbian draaiend hadden op de raspberry pi. Daarom zijn we over gestapt naar Ubuntu hier werkte het wel op.
+Voor de camera hebben we een camera op de raspberry pi werkend echter wordt deze niet meer gebruikt maar een telefoon die bestand upload naar server.
+De camera modulen staat wel gereed in de git in dien we het nog willen gebruiken. 
