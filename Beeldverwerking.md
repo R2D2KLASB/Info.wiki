@@ -16,32 +16,7 @@ Documentatie (doxygen):
 https://github.com/R2D2KLASB/Beeldverwerking/blob/main/doxygen/index.html
 ( Moet nog een page worden op github )
 Structuur beeldverwerking:
-
-           ──
-          │                  beeldverwerking/
-          │             ──   ├─ handler/
-          │            │     │  ├─ eventhandler.py
-          │            │     │
-          │            │     ├─ web/
-          │            │     │  ├─ app.py
-          │            │     │
-          │            │     ├─ image/
-          │  Modules —-│     │  ├─ editor.py
-          │            │     │  ├─ gcode.py
-          │            │     │
- ROS2   —-│            │     ├─ pi/
-Package   │            │     │  ├─ camera.py
-          │            │     │
-          │            │     ├─ publisher/
-          │            │     │  ├─ publishernode.py
-          │            │     │
-          │            │     ├─ listener/
-          │            │     │  ├─ listenernode.py
-          │             ──   │
-          │            │     ├─ talker.py
-          │     Main —-│     │
-          │            │     ├─ listener.py
-           ──           ──
+![image](https://user-images.githubusercontent.com/43675529/163957686-60d7deb5-d3b7-47c2-a894-cc8fc4a495ff.png)
 
 
 Libraries:
