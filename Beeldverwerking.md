@@ -21,16 +21,21 @@ Structuur beeldverwerking:
 
 
 Libraries:
+
 Web interface:
 * Flask
+
 Foto bewerking:
 * OpenCV
 * Potrace
 * Numpy
+
 Gcode
 * svg-to-gcode
+
 Pi
 * RPi.GPIO
+
 ROS2
 * rclpy
 
