@@ -21,17 +21,17 @@ Structuur beeldverwerking:
 
 Libraries:
 Web interface:
-Flask
+* Flask
 Foto bewerking:
-OpenCV
-Potrace
-Numpy
+* OpenCV
+* Potrace
+* Numpy
 Gcode
-svg-to-gcode
+* svg-to-gcode
 Pi
-RPi.GPIO
+* RPi.GPIO
 ROS2
-rclpy
+* rclpy
 
 ## Stand van zaken
 Momenteel zijn we bezig met de Gcode optimaliseren voor hardware. Want de Gcode die wij terug kregen van het omzetten van een img was te groot waardoor het te lang duurde om deze te teken.
