@@ -10,6 +10,54 @@ In het begin van het project hadden we er voor gekozen om een raspberry pi te ge
 Ook hebben wij de keuzen gemaakt om de gemaakte afbeeldingen niet op te slaan behalve de last genomen foto en deze word overwritte bij nemen van een nieuwe foto.
 De foto's worden gemaakt door een telefoon zodat we de foto kunnen uploaden via onze website die vervolgens automatische alles omzet en verstuurd.
 
+Repository:
+https://github.com/R2D2KLASB/Beeldverwerking
+Documentatie (doxygen):
+https://github.com/R2D2KLASB/Beeldverwerking/blob/main/doxygen/index.html
+( Moet nog een page worden op github )
+Structuur beeldverwerking:
+
+           ──
+          │                  beeldverwerking/
+          │             ──   ├─ handler/
+          │            │     │  ├─ eventhandler.py
+          │            │     │
+          │            │     ├─ web/
+          │            │     │  ├─ app.py
+          │            │     │
+          │            │     ├─ image/
+          │  Modules —-│     │  ├─ editor.py
+          │            │     │  ├─ gcode.py
+          │            │     │
+ ROS2   —-│            │     ├─ pi/
+Package   │            │     │  ├─ camera.py
+          │            │     │
+          │            │     ├─ publisher/
+          │            │     │  ├─ publishernode.py
+          │            │     │
+          │            │     ├─ listener/
+          │            │     │  ├─ listenernode.py
+          │             ──   │
+          │            │     ├─ talker.py
+          │     Main —-│     │
+          │            │     ├─ listener.py
+           ──           ──
+
+
+Libraries:
+Web interface:
+Flask
+Foto bewerking:
+OpenCV
+Potrace
+Numpy
+Gcode
+svg-to-gcode
+Pi
+RPi.GPIO
+ROS2
+rclpy
+
 ## Stand van zaken
 Momenteel zijn we bezig met de Gcode optimaliseren voor hardware. Want de Gcode die wij terug kregen van het omzetten van een img was te groot waardoor het te lang duurde om deze te teken.
 Ook zijn we bezig met het verfijnen van de beeldverwerking op de img. Het komt af en toe nog voor dat bij het maken van een foto sommigen lijnen verwaarloost worden waardoor de tekening niet mooi uit komt. Het verwerken van beeld doen we op het moment met de Kenny methode.
