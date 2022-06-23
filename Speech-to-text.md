@@ -29,8 +29,8 @@ Op deze manier is dat dus wel mogelijk dit zullen we dan ook aan spelers uit moe
 
 
 # Stand van zaken
-Momenteel hebben we een stuk code om de spraak naar een json regel waar in de gesproken tekst staat. 
-Daarnaast hebben we een stuk code waarmee deze tekst omgezet kan worden tot Gcode. Hier zijn we enkel nog aan het wachten totdat we weten hoe groot de letters ongeveer zijn voordat we alle letters zelf kunnen invoeren. 
+We zijn bezig om alle animaties op de martix te krijgen. 
+Daarnaast wordt er gewerkt, in samenwerking met mensen van hardware, om de joystick verplaatsingen op het schermpje te zien krijgen.
 
 # Voorgaand Werk
 
