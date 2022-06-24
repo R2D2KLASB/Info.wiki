@@ -22,8 +22,7 @@ De matrix is gekozen voor de grote. Origineel was dit niet de juiste, we wilde n
 Door een fout aan onze kant is eentje besteld van 32*16 pixels besteld. Hierdoor zullen de animaties minder detaills hebben. 
 
 ## Spraak (zeeslag):
-We hebben ervoor gekozen dat de speler het volgende moet zeggen “letter %a cijfer %b”. Anders kan pakt hij te vaak verkeerde waarde door al het achtergond geluid. Tevens probeerd hij bij de ‘d’ in enige combi met een cijfer er vaak ’de’ van te maken. Hierdoor is het niet te achterhalen welke positie de speler wil schieten. 
-Op deze manier is dat dus wel mogelijk dit zullen we dan ook aan spelers uit moeten leggen. Dit zal gedaan worden door middel van een spel instructie.
+De speler kan door op de knop te drukken de locatie inspreken. Mocht de speler dan tijdens de timer van het inspreken van gedachte veranderen dan kan hij nog snel een nieuwe positie inspreken en dan pakt hij de laatst opgegeven locatie om te vuren. 
 
 # Stand van zaken
 We zijn bezig om alle animaties op de martix te krijgen. 
