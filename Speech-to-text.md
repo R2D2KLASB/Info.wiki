@@ -10,7 +10,8 @@ Deze Json string zal worden omgezet naar de Gcode wat vervolgens in een node wor
 # Design keuzes
 ## API
 In eerste instantie hebben we geprobeerd de API van Google te gebruiken voor het daadwerkelijk omzetten van de text. Echter kwamen we erachter dat de API van Microsoft makkelijker werkt. Beide waren aan te roepen met de CURL library. 
-## input keuze
+
+## Opnamen spraak
 Voor het opnemen van de stem hebben wij gekozen voor Portaudio. Deze werkt namelijk op windows en linux. Tevens kan je hierbij meerdere geluids channels gebruiken. Echter zullen wij dit waarschijnlijk niet nodig hebben.
 
 ## Joystick keuzes:
@@ -19,11 +20,8 @@ Hier zouden we slechts 6 pins beschikbaar hebben waar geen van 5V uitgeeft. Wij 
 
 ## Matrix keuze: 
 De matrix is gekozen voor de grote. Origineel was dit niet de juiste, we wilde namelijk een met een hogere pixel density. 
-Door een fout aan onze kant is eentje besteld van 32*16 pixels besteld. Hierdoor zullen de animaties minder detaills hebben. 
+Door een fout aan onze kant is eentje besteld van 32*16 pixels besteld. 
+Op de matix zijn verschillende animaties te zien. Zoals een animatie voor een shot wat mis is geschoten en een animatie voor een raak geschoten schot.
 
 ## Spraak (zeeslag):
 De speler kan door op de knop te drukken de locatie inspreken. Mocht de speler dan tijdens de timer van het inspreken van gedachte veranderen dan kan hij nog snel een nieuwe positie inspreken en dan pakt hij de laatst opgegeven locatie om te vuren. 
-
-# Stand van zaken
-We zijn bezig om alle animaties op de martix te krijgen. 
-Daarnaast wordt er gewerkt, in samenwerking met mensen van hardware, om de joystick verplaatsingen op het schermpje te zien krijgen.
